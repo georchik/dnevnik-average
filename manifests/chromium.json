@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Средний балл — Петербургский дневник",
+  "version": "1.6.1",
+  "description": "Взвешенный средний балл рядом с итогом по предмету.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dnevnik2.petersburgedu.ru/*"
+      ],
+      "js": [
+        "average.js",
+        "read-type.js",
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://dnevnik2.petersburgedu.ru/*"
+      ],
+      "js": [
+        "average.js",
+        "settings-bridge.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Настройки среднего балла",
+    "default_popup": "settings.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "64": "icons/icon-64.png",
+      "96": "icons/icon-96.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "64": "icons/icon-64.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  }
+}

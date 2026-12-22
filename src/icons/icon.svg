@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Средний балл</title>
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="#176F32"/>
+  <path d="M39 34H89" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M43 57L85 98M85 57L43 98" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+</svg>

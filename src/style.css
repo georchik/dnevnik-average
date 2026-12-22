@@ -1,0 +1,40 @@
+.dnevnik-average-total-cell {
+  position: relative !important;
+  min-width: 90px !important;
+}
+.dnevnik-average-total-cell > feature-estimate-cell {
+  display: block !important;
+  width: 42% !important;
+}
+.dnevnik-average-badge {
+  position: absolute !important;
+  inset-inline-end: 8px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: inline-block !important;
+  box-sizing: border-box !important;
+  min-width: 3.8em !important;
+  text-align: center !important;
+  font: 600 12px/1.35 system-ui, sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+  padding: 2px 4px !important;
+  border-radius: 4px !important;
+  white-space: nowrap !important;
+  cursor: help !important;
+}
+.dnevnik-average-badge[data-grade="green"] {
+  color: #176f32 !important;
+  background: #e0f5e5 !important;
+}
+.dnevnik-average-badge[data-grade="yellow"] {
+  color: #916200 !important;
+  background: #fff3c1 !important;
+}
+.dnevnik-average-badge[data-grade="orange"] {
+  color: #a4480b !important;
+  background: #ffe5ce !important;
+}
+.dnevnik-average-badge[data-grade="red"] {
+  color: #a52222 !important;
+  background: #ffe1e1 !important;
+}

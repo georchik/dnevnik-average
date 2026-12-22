@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Настройки среднего балла</title>
+  <link rel="stylesheet" href="settings.css">
+  <script defer src="average.js"></script>
+  <script defer src="settings.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Средний балл</h1>
+    <form id="settings-form">
+      <fieldset>
+        <legend>Веса оценок</legend>
+        <p class="hint">Вес 5 означает, что одна оценка учитывается пять раз.</p>
+        <label>Контрольная работа <input type="number" id="control" min="0.000001" step="any" required></label>
+        <label>Проверочная работа <input type="number" id="check" min="0.000001" step="any" required></label>
+        <label>Тест <input type="number" id="test" min="0.000001" step="any" required></label>
+        <label>Практическая работа <input type="number" id="practical" min="0.000001" step="any" required></label>
+        <label>Обычная оценка <input type="number" id="regular" min="0.000001" step="any" required></label>
+      </fieldset>
+      <fieldset>
+        <legend>Пороги цветов</legend>
+        <label><span><i class="swatch green"></i>Зелёный от</span><input type="number" id="green" min="1" max="5" step="0.01" required></label>
+        <label><span><i class="swatch yellow"></i>Жёлтый от</span><input type="number" id="yellow" min="1" max="5" step="0.01" required></label>
+        <label><span><i class="swatch orange"></i>Оранжевый от</span><input type="number" id="orange" min="1" max="5" step="0.01" required></label>
+        <div class="red-threshold"><i class="swatch red"></i><span>Красный ниже <strong id="red-value">2,60</strong></span></div>
+      </fieldset>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <div class="buttons">
+        <button type="button" class="secondary" id="reset">Сбросить</button>
+        <button type="submit" id="save">Сохранить</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
